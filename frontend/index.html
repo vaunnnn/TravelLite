@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TraveLite - Your Organized Adventure Awaits in the Philippines</title>
+    <meta name="description"
+        content="Discover handpicked itineraries and real-time city details for Philippine destinations.">
+    <!-- Google Fonts for modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">TraveLite</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Your organized adventure awaits.</h1>
+            <div class="search-container">
+                <div class="search-bar">
+                    <svg class="icon-location" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    <input type="text" id="citySearch" placeholder="Where are you going in the Philippines?">
+                    <button id="exploreBtn" class="btn-primary">
+                        <svg class="icon-search" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        Explore City
+                    </button>
+                </div>
+
+                <!-- City Details Fetch Component -->
+                <div id="cityDetailsContainer" class="city-details-card hidden">
+                    <div id="cityDetailsContent">
+                        <!-- Dynamic content injected here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sample Places / Curated Experiences -->
+    <section class="sample-places container">
+        <div class="section-header">
+            <h2>Curated Experiences</h2>
+            <p>Discover handpicked itineraries designed for the organized adventurer.<br>From breathtaking beaches to
+                historic mountain terraces.</p>
+        </div>
+
+        <div class="places-grid">
+            <!-- Card 1: Palawan -->
+            <div class="place-card large-card">
+                <img src="./images/card_palawan_1777118797181.png" alt="El Nido, Palawan" class="card-img">
+                <div class="card-content">
+                    <div class="tags">
+                        <span class="tag">#IslandHopping</span>
+                        <span class="tag">#Beach</span>
+                    </div>
+                    <h3>El Nido, Palawan</h3>
+                    <p class="subtitle"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg> Best visited Dec - May</p>
+                    <p class="desc">Navigate the majestic lagoons and pristine beaches with our seamless itinerary. We
+                        handle the boat scheduling so you can focus on the awe-inspiring karst landscapes.</p>
+                    <a href="#" class="card-link">View Itinerary &rarr;</a>
+                </div>
+            </div>
+
+            <div class="small-cards-wrapper">
+                <!-- Card 2: Banaue -->
+                <div class="place-card small-card">
+                    <img src="./images/card_banaue_1777118813603.png" alt="Banaue" class="card-img">
+                    <div class="card-content">
+                        <div class="tags">
+                            <span class="tag">#Culture</span>
+                        </div>
+                        <h3>Banaue</h3>
+                        <p class="desc">Trek the ancient, meticulously organized rice terraces.</p>
+                        <a href="#" class="card-link">Discover &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Siargao -->
+                <div class="place-card small-card">
+                    <img src="./images/card_siargao_1777118828802.png" alt="Siargao" class="card-img">
+                    <div class="card-content">
+                        <div class="tags">
+                            <span class="tag">#Surf</span>
+                        </div>
+                        <h3>Siargao</h3>
+                        <p class="desc">Catch the perfect wave with highly curated local guides.</p>
+                        <a href="#" class="card-link">Discover &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Card 4: Boracay -->
+                <div class="place-card small-card">
+                    <img src="./images/card_palawan_1777118797181.png" alt="Boracay" class="card-img"
+                        style="filter: hue-rotate(45deg);">
+                    <div class="card-content">
+                        <div class="tags">
+                            <span class="tag">#Nightlife</span>
+                            <span class="tag">#Relax</span>
+                        </div>
+                        <h3>Boracay</h3>
+                        <p class="desc">Experience the vibrant sunsets and world-class white sand.</p>
+                        <a href="#" class="card-link">Discover &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">TraveLite</a>
+                <p class="copyright">&copy; 2026 TraveLite Philippines.<br>Your organized adventure awaits.</p>
+                <!-- Stylized Coconut Tree Logo -->
+                <svg class="coconut-tree" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                    fill="none" stroke="#005b9f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <!-- Trunk -->
+                    <path d="M12 22c-1-5-3-12-2-15" />
+                    <!-- Leaves -->
+                    <path d="M10 7c-2 2-6 2-8 0 4-3 6-3 8 0z" />
+                    <path d="M10 7c0-2-2-6-4-8 3 4 5 5 4 8z" />
+                    <path d="M10 7c2-2 6-2 8 0-4-3-6-3-8 0z" />
+                    <path d="M10 7c0-2 2-6 4-8-3 4-5 5-4 8z" />
+                    <!-- Ground -->
+                    <path d="M8 22h8" />
+                </svg>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <a href="#">About Us</a>
+                    <a href="#">Sustainable Tourism</a>
+                    <a href="#">Data Sources</a>
+                </div>
+                <div class="link-group">
+                    <a href="#">Travel Guides</a>
+                    <a href="#">Support</a>
+                </div>
+                <div class="link-group">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
