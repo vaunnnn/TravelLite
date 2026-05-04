@@ -37,7 +37,8 @@
                         <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                         <circle cx="12" cy="10" r="3"></circle>
                     </svg>
-                    <input type="text" id="citySearch" placeholder="Where are you going in the Philippines?">
+                    <input type="text" id="citySearch" placeholder="Where are you going in the Philippines?"
+                        autocomplete="off">
                     <button id="exploreBtn" class="btn-primary">
                         <svg class="icon-search" xmlns="http://www.w3.org/2000/svg" width="18" height="18"
                             viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -47,6 +48,49 @@
                         </svg>
                         Explore City
                     </button>
+                </div>
+
+                <!-- Custom Suggestions Dropdown -->
+                <div id="cityDropdown" class="city-dropdown hidden">
+                    <div class="dropdown-header">POPULAR DESTINATIONS</div>
+                    <ul class="dropdown-list">
+                        <li class="dropdown-item" data-value="Cebu City">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="icon-pin">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Cebu City</span>
+                        </li>
+                        <li class="dropdown-item" data-value="Manila">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="icon-pin">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Manila</span>
+                        </li>
+                        <li class="dropdown-item" data-value="El Nido">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="icon-pin">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>El Nido</span>
+                        </li>
+                        <li class="dropdown-item" data-value="Siargao">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="icon-pin">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>Siargao</span>
+                        </li>
+                    </ul>
                 </div>
 
                 <!-- City Details Fetch Component -->

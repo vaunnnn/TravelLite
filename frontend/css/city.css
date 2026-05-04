@@ -1,1 +1,343 @@
-/* Styles specific to the city results page: weather card, country info panel, and tourist spots grid. */
+/* City Page Specific Styles */
+
+/* Navbar Override */
+.navbar {
+    position: relative;
+    background-color: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    padding: 16px 0;
+}
+
+.nav-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    background: transparent;
+    border: none;
+    backdrop-filter: none;
+    padding: 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: var(--text-light);
+    font-weight: 500;
+    font-size: 15px;
+    padding-bottom: 4px;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--primary-blue);
+}
+
+.nav-links a.active {
+    border-bottom: 2px solid var(--primary-blue);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-actions .icon {
+    color: var(--primary-blue);
+    cursor: pointer;
+}
+
+/* Main Layout */
+.city-main {
+    padding-top: 32px;
+    padding-bottom: 64px;
+}
+
+/* Hero Section */
+.city-hero {
+    margin-bottom: 40px;
+}
+
+.city-hero-bg {
+    height: 350px;
+    border-radius: 16px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    /* Default gradient placeholder */
+    background-image: linear-gradient(to right, #ece9e6, #ffffff);
+}
+
+.city-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0) 60%);
+}
+
+.city-hero-content {
+    position: absolute;
+    bottom: 32px;
+    left: 40px;
+    color: var(--white);
+    z-index: 10;
+}
+
+.city-hero-content h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.city-hero-content p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Content Grid */
+.city-content {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 32px;
+}
+
+@media (max-width: 992px) {
+    .city-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Sidebar Info Cards */
+.info-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 32px 24px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+/* Weather Card */
+.weather-card {
+    text-align: center;
+}
+
+.weather-main {
+    margin-bottom: 32px;
+}
+
+.weather-main .icon-sun-cloud {
+    color: var(--primary-blue);
+    margin-bottom: 16px;
+}
+
+.weather-main h2 {
+    font-size: 40px;
+    color: var(--text-main);
+    margin-bottom: 4px;
+}
+
+.weather-main p {
+    color: var(--text-light);
+    font-size: 16px;
+}
+
+.weather-details {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--soft-blue);
+    padding-top: 24px;
+    color: var(--text-main);
+    font-size: 14px;
+}
+
+/* City Info Card */
+.city-info-card h3 {
+    font-size: 18px;
+    margin-bottom: 24px;
+    color: var(--text-main);
+}
+
+.info-list {
+    list-style: none;
+}
+
+.info-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--soft-blue);
+    font-size: 15px;
+    color: var(--text-light);
+}
+
+.info-list li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.info-list li .value {
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+/* Attractions */
+.attractions-content .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.attractions-content .section-header h2 {
+    font-size: 20px;
+    color: var(--text-main);
+}
+
+.view-all {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.attractions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.attraction-card {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.attraction-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+}
+
+.attraction-img-wrapper {
+    position: relative;
+    height: 200px;
+}
+
+.attraction-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: var(--accent-green);
+    color: var(--white);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.attraction-info {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.attraction-info h4 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: var(--text-main);
+}
+
+.attraction-info p {
+    font-size: 14px;
+    color: var(--text-light);
+    line-height: 1.5;
+    margin-bottom: 16px;
+    flex: 1;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.attraction-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--soft-blue);
+    padding-top: 16px;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+.rating svg {
+    color: var(--accent-yellow);
+    fill: var(--accent-yellow);
+}
+
+.rating span {
+    color: var(--text-light);
+    font-weight: 400;
+}
+
+.bookmark {
+    color: var(--primary-blue);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.bookmark:hover {
+    transform: scale(1.1);
+}
+
+/* Skeletons */
+.skeleton .img-skeleton {
+    height: 200px;
+    background: #e2e8f0;
+    animation: pulse 1.5s infinite ease-in-out;
+}
+
+.skeleton .content-skeleton {
+    padding: 20px;
+}
+
+.skeleton .line {
+    height: 16px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    animation: pulse 1.5s infinite ease-in-out;
+}
+
+.skeleton .title-line { width: 70%; height: 20px; }
+.skeleton .bottom-line { width: 40%; margin-top: 24px; }
+
+@keyframes pulse {
+    0% { opacity: 0.6; }
+    50% { opacity: 1; }
+    100% { opacity: 0.6; }
+}

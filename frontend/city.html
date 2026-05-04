@@ -1,1 +1,131 @@
-<!-- City results page: renders the combined city description, current weather card, and tourist spots list. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Details - TraveLite</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/city.css">
+</head>
+<body>
+    <!-- Header matching reference image -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="logo">TraveLite</a>
+            <nav class="nav-links">
+                <a href="#" class="active">Destinations</a>
+                <a href="#">Itineraries</a>
+                <a href="#">Explore</a>
+                <a href="#">Concierge</a>
+                <a href="#">My Trips</a>
+            </nav>
+            <div class="nav-actions">
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                <button class="btn-primary">Plan a Trip</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="city-main">
+        <!-- Hero section -->
+        <section class="city-hero container">
+            <div class="city-hero-bg" id="heroBg">
+                <div class="city-hero-overlay"></div>
+                <div class="city-hero-content">
+                    <h1 id="cityName">Loading...</h1>
+                    <p id="citySubtitle">Discovering details</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <section class="city-content container">
+            <!-- Left Column: Info Cards -->
+            <div class="info-sidebar">
+                <!-- Weather Card -->
+                <div class="card weather-card">
+                    <div class="weather-main">
+                        <img id="weatherIcon" src="" alt="Weather" style="display:none; width:64px; height:64px; margin: 0 auto 16px;">
+                        <svg id="weatherSkeleton" class="icon-sun-cloud" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="M4.93 4.93l1.41 1.41"></path><path d="M17.66 17.66l1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="M6.34 17.66l-1.41 1.41"></path><path d="M19.07 4.93l-1.41 1.41"></path><path d="M12 7a5 5 0 0 0-3.54 8.54A5 5 0 1 0 17 12a5 5 0 0 0-5-5z"></path></svg>
+                        <h2 id="temp">--°C</h2>
+                        <p id="condition">Loading Weather...</p>
+                    </div>
+                    <div class="weather-details">
+                        <span>Humidity: <span id="humidity">--%</span></span>
+                        <span>Wind: <span id="wind">-- km/h</span></span>
+                    </div>
+                </div>
+
+                <!-- City Info Card -->
+                <div class="card city-info-card">
+                    <h3>City Information</h3>
+                    <ul class="info-list">
+                        <li><span>Region</span> <span id="region" class="value">--</span></li>
+                        <li><span>Population</span> <span id="population" class="value">--</span></li>
+                        <li><span>Language</span> <span id="language" class="value">--</span></li>
+                        <li><span>Currency</span> <span id="currency" class="value">--</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Column: Attractions -->
+            <div class="attractions-content">
+                <div class="section-header">
+                    <h2>Popular Attractions</h2>
+                    <a href="#" class="view-all">View All &rarr;</a>
+                </div>
+                <div class="attractions-grid" id="attractionsGrid">
+                    <!-- Skeleton Cards for Loading State -->
+                    <div class="attraction-card skeleton">
+                        <div class="img-skeleton"></div>
+                        <div class="content-skeleton">
+                            <div class="line title-line"></div>
+                            <div class="line desc-line"></div>
+                            <div class="line desc-line"></div>
+                            <div class="line bottom-line"></div>
+                        </div>
+                    </div>
+                    <div class="attraction-card skeleton">
+                        <div class="img-skeleton"></div>
+                        <div class="content-skeleton">
+                            <div class="line title-line"></div>
+                            <div class="line desc-line"></div>
+                            <div class="line desc-line"></div>
+                            <div class="line bottom-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">TraveLite</a>
+                <p class="copyright">&copy; 2026 TraveLite Philippines.<br>Your organized adventure awaits.</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <a href="#">About Us</a>
+                    <a href="#">Sustainable Tourism</a>
+                </div>
+                <div class="link-group">
+                    <a href="#">Travel Guides</a>
+                    <a href="#">Support</a>
+                </div>
+                <div class="link-group">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/city.js"></script>
+</body>
+</html>
